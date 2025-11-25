@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Happy Birthday</string>
+    <string name="hint_name">Введите имя</string>
+    <string name="hint_age">Введите возраст</string>
+    <string name="button_next">Поздравить</string>
+    <string name="greeting">С днем рождения, %1$s!</string>
+    <string name="age_text">Возраст: %1$d</string>
+</resources>
